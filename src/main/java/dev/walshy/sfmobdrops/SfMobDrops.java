@@ -30,6 +30,7 @@ public class SfMobDrops extends JavaPlugin implements Listener {
     @Override
     public void onEnable() {
         setInstance(this);
+        getLogger().info("✦ 🎁 Loading SFMobDrops... ✦ | Original SFMobDrops by WalshyDev | Maintained by wickidcow");
         saveDefaultConfig();
 
         final Plugin slimefun = getServer().getPluginManager().getPlugin("Slimefun");
