@@ -27,7 +27,7 @@ def audit_readonly_build(text: str) -> None:
         "Run MobDrops unit tests with MockBukkit 26.2",
         "Compile against Slimefun Legacy / Paper 1.21.11",
         "Compile against Slimefun Legacy / Paper 26.2",
-        "Compile against Slimefun Legacy / Paper 26.3 alpha",
+        "Compile against Slimefun Legacy / Paper 26.3 stable",
     ):
         if required not in text:
             raise ValueError(f"Required build and JAR evidence removed: {required}")
