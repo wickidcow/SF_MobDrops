@@ -2,7 +2,7 @@ name: Publish explicitly approved MobDrops release
 
 on:
   workflow_run:
-    workflows: ['Build MobDrops Legacy']
+    workflows: ['Build SFMobDrops Legacy']
     types: [completed]
     branches: [main]
   workflow_dispatch:
